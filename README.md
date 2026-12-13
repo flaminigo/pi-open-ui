@@ -1,10 +1,10 @@
 # Pi Open UI
 
-Optional UI extensions for [Pi](https://pi.dev/). Each extension is a separate package so you can install just the UI changes you want.
+Optional UI extensions for [Pi](https://pi.dev/). The initial `pi-open-ui` package contains Soft Prompt only.
 
 | Extension | What it does | npm package |
 | --- | --- | --- |
-| [Soft Prompt](packages/soft-prompt/) | Replaces the prompt’s horizontal rules with a tinted surface using the active theme’s palette. | `pi-soft-prompt` |
+| [Soft Prompt](packages/soft-prompt/) | Replaces the prompt’s horizontal rules with a tinted surface using the active theme’s palette. | `pi-open-ui` |
 
 Themes live separately in [Pi Themes](https://github.com/flaminigo/pi-themes). No theme package is required for Soft Prompt.
 
